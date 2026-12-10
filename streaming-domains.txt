@@ -1,5 +1,5 @@
 # Streaming domains — merged list
-# Generated: 2026-12-09T19:55:19Z
+# Generated: 2026-12-10T21:55:44Z
 # Sources: primevideo, disney, hulu, hbo, netflix + custom
 # Total entries: 299
 # Format: plain domains, one per line
