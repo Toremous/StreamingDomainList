@@ -1,7 +1,7 @@
 # Streaming domains — merged list
-# Generated: 2026-12-29T14:30:08Z
+# Generated: 2026-12-30T13:38:18Z
 # Sources: primevideo, disney, hulu, hbo, netflix + custom
-# Total entries: 299
+# Total entries: 300
 # Format: plain domains, one per line
 
 112263.com
@@ -25,6 +25,7 @@ brightline.tv
 callhulu.com
 cinemax.com
 cloudfront.net
+d1mgq2hv32qvw2.cloudfront.net
 d1v5ir2lpwr8os.cloudfront.net
 d22qjgkvxw22r6.cloudfront.net
 d25xi40x97liuc.cloudfront.net
